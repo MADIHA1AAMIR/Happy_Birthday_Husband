@@ -1,0 +1,1746 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Heart ❤️</title>
+<link rel="icon" href="data:image/svg+xml,
+<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22>
+<text y=%22.9em%22 font-size=%2290%22>❤️</text>
+</svg>">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Dancing+Script:wght@500;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+:root{
+--gold:#d4af70;
+--gold-light:#f4dfaa;
+--red:#8b1526;
+--black:#050505;
+}
+
+body{
+background:#050505;
+color:#eee;
+font-family:'Cormorant Garamond',serif;
+overflow-x:hidden;
+}
+
+html{scroll-behavior:smooth}
+
+#particles{
+position:fixed;
+inset:0;
+pointer-events:none;
+overflow:hidden;
+z-index:1;
+}
+
+.particle{
+position:absolute;
+bottom:-40px;
+color:#9e2638;
+animation:floatUp linear infinite;
+opacity:0;
+}
+
+@keyframes floatUp{
+0%{transform:translateY(0) rotate(0);opacity:0}
+15%{opacity:.7}
+100%{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+h1,h2{font-family:'Dancing Script',cursive}
+.gold{color:var(--gold)}
+
+.hidden{display:none!important}
+
+/* PASSWORD SCREEN */
+
+#gate {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 25px;
+
+    background:
+        linear-gradient(
+            rgba(10, 0, 0, 0.48),
+            rgba(10, 0, 0, 0.72)
+        ),
+        url("assets/birthday.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    position: relative;
+    z-index: 3;
+}
+.gate-content {
+    max-width: 650px;
+    width: 100%;
+    padding: 30px 20px;
+    background: rgba(10, 0, 0, 0.28);
+    backdrop-filter: blur(3px);
+    border: 1px solid rgba(212, 175, 112, 0.4);
+    border-radius: 20px;
+    box-shadow: 0 0 35px rgba(160, 0, 0, 0.25);
+}
+
+.gate-content{
+max-width:650px;
+width:100%;
+}
+
+.small-title{
+color:#aaa;
+letter-spacing:5px;
+font-size:12px;
+text-transform:uppercase;
+margin-bottom:30px;
+}
+.birthday-text {
+    font-family: 'Dancing Script', cursive;
+    color: #d4af70;
+    font-size: clamp(28px, 5vw, 42px);
+    margin-top: 20px;
+    text-shadow: 0 0 15px rgba(180, 20, 40, 0.7);
+    animation: birthdayGlow 2s infinite alternate;
+}
+
+@keyframes birthdayGlow {
+    from {
+        text-shadow: 0 0 8px #8b1526;
+    }
+    to {
+        text-shadow: 0 0 25px #d4af70, 0 0 35px #8b1526;
+    }
+}
+
+.gate-title{
+font-size:clamp(35px,7vw,65px);
+line-height:1.3;
+font-weight:400;
+text-transform:uppercase;
+letter-spacing:2px;
+}
+
+.gate-heart{
+font-size:35px;
+margin:25px;
+animation:pulse 2s infinite;
+filter:drop-shadow(0 0 15px red);
+}
+
+@keyframes pulse{
+50%{transform:scale(1.3)}
+}
+
+.script{
+font-family:'Dancing Script',cursive;
+color:var(--gold-light);
+font-size:48px;
+}
+
+.password-box{
+margin-top:30px;
+}
+
+input{
+width:min(280px,90%);
+padding:15px;
+border-radius:40px;
+margin:15px;
+border:1px solid var(--gold);
+background:#000;
+color:var(--gold-light);
+text-align:center;
+font-size:16px;
+outline:none;
+}
+
+input::placeholder{color:#a58a62}
+
+.main-btn{
+display:inline-block;
+margin-top:20px;
+padding:14px 35px;
+color:var(--gold-light);
+border:1px solid #9e793d;
+text-decoration:none;
+letter-spacing:3px;
+font-size:12px;
+text-transform:uppercase;
+background:transparent;
+cursor:pointer;
+transition:.4s;
+}
+
+.main-btn:hover{
+background:#8b1526;
+box-shadow:0 0 30px #8b152666;
+}
+
+#error{
+color:#ffb3b3;
+margin-top:10px;
+}
+
+/* MAIN WEBSITE */
+
+#website{
+display:none;
+}
+
+nav{
+position:sticky;
+top:0;
+z-index:10;
+background:#080808ee;
+backdrop-filter:blur(15px);
+border-bottom:1px solid #39231a;
+padding:17px 10px;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:25px;
+}
+
+nav a{
+color:#eee;
+text-decoration:none;
+font-size:12px;
+letter-spacing:2px;
+text-transform:uppercase;
+transition:.3s;
+}
+
+nav a:hover{color:var(--gold-light)}
+
+#intro {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 25px;
+
+    background:
+        linear-gradient(
+            rgba(5, 0, 0, 0.55),
+            rgba(10, 0, 0, 0.75)
+        ),
+        url("assets/header-img.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+}
+
+.intro-content {
+    position: relative;
+    z-index: 2;
+    padding: 30px;
+    background: rgba(0, 0, 0, 0.20);
+    backdrop-filter: blur(2px);
+    border-radius: 20px;
+}
+
+.intro-title{
+font-size:clamp(35px,7vw,65px);
+line-height:1.2;
+font-weight:400;
+text-transform:uppercase;
+letter-spacing:2px;
+text-shadow: 0 0 15px rgba(0,0,0,0.9);
+}
+.script {
+    text-shadow: 0 0 20px #8b1526;
+}
+
+.intro-heart{
+color:var(--gold);
+font-size:25px;
+margin:30px;
+}
+
+section.content-section{
+padding:100px 20px;
+min-height:80vh;
+position:relative;
+z-index:2;
+text-align:center;
+}
+
+.section-label{
+font-size:12px;
+color:var(--gold);
+letter-spacing:5px;
+text-transform:uppercase;
+margin-bottom:20px;
+}
+
+.section-title{
+font-size:clamp(40px,6vw,65px);
+font-weight:400;
+margin-bottom:25px;
+}
+
+.section-subtitle{
+color:#aaa;
+font-size:18px;
+margin-bottom:50px;
+}
+
+/* HANGING MEMORIES GALLERY */
+
+.hanging-gallery {
+    max-width: 1000px;
+    margin: 100px auto 50px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 50px 30px;
+    align-items: start;
+}
+
+/* FRAME */
+
+.hanging-frame {
+    position: relative;
+    text-align: center;
+
+    animation: gentleSwing 5s ease-in-out infinite;
+
+    transform-origin: top center;
+}
+
+/* DIFFERENT SWING TIMINGS */
+
+.frame-1 { animation-delay: 0s; }
+.frame-2 { animation-delay: 1s; }
+.frame-3 { animation-delay: 2s; }
+.frame-4 { animation-delay: 1.5s; }
+.frame-5 { animation-delay: .5s; }
+.frame-6 { animation-delay: 2.5s; }
+.frame-7 { animation-delay: 1.2s; }
+.frame-8 { animation-delay: 2s; }
+.frame-9 { animation-delay: .5s; }
+
+/* CHAINS */
+
+.chain {
+    width: 7px;
+    height: 85px;
+    margin: auto;
+
+    background:
+      repeating-linear-gradient(
+        to bottom,
+        #b38b8b 0px,
+        #5e3038 4px,
+        #d2aaaa 7px,
+        #351b22 10px
+      );
+
+    border-radius: 5px;
+
+    position: relative;
+}
+
+/* FRAME BOX */
+
+.photo-frame {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+
+    padding: 12px;
+
+    background: linear-gradient(
+        145deg,
+        #e0b5a7,
+        #4c2028,
+        #c18c72,
+        #290e15
+    );
+
+    border: 2px solid #7e4149;
+
+    box-shadow:
+        0 0 12px #8b152633,
+        0 0 25px #d4af3711,
+        inset 0 0 12px #000;
+
+    position: relative;
+}
+
+/* INNER BORDER */
+
+.photo-frame::before {
+    content: "";
+    position: absolute;
+    inset: 5px;
+
+    border: 1px solid #d4af70;
+    pointer-events: none;
+}
+
+/* PHOTOS */
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    display: block;
+
+    border: 2px solid #16090b;
+    filter: saturate(.85);
+
+    transition: .6s;
+}
+
+.hanging-frame:hover img {
+    filter: saturate(1.1);
+    transform: scale(1.03);
+}
+
+.hanging-frame:hover .photo-frame {
+    box-shadow:
+        0 0 25px #d4af7055,
+        0 0 40px #8b152655;
+}
+
+/* CAPTIONS */
+
+.hanging-frame p {
+    font-family: 'Dancing Script', cursive;
+    font-size: 27px;
+    color: #d4af70;
+
+    margin-top: 20px;
+    text-shadow: 0 0 12px #8b152644;
+}
+
+/* SWING ANIMATION */
+
+@keyframes gentleSwing {
+    0%, 100% {
+        transform: rotate(2deg);
+    }
+
+    50% {
+        transform: rotate(-2deg);
+    }
+}
+
+/* CENTER FRAMES OFFSET */
+
+.frame-4 {
+    margin-top: 70px;
+}
+
+.frame-5 {
+    margin-top: 100px;
+}
+
+/* MOBILE */
+
+@media(max-width: 700px) {
+
+    .hanging-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 35px 18px;
+        margin-top: 60px;
+    }
+
+    .chain {
+        height: 55px;
+    }
+
+    .photo-frame {
+        padding: 8px;
+    }
+
+    .hanging-frame p {
+        font-size: 22px;
+    }
+
+    .frame-4,
+    .frame-5 {
+        margin-top: 0;
+    }
+}
+
+@media(max-width: 420px) {
+
+    .hanging-gallery {
+        gap: 25px 12px;
+    }
+
+    .chain {
+        height: 40px;
+    }
+
+    .photo-frame {
+        padding: 6px;
+    }
+
+    .hanging-frame p {
+        font-size: 19px;
+    }
+
+}
+
+/* OLD PAPER LOVE LETTER */
+
+.letter-box {
+    background-image: url("assets/letter.jpeg");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 25px;
+
+    width: 100%;
+    max-width: 800px;
+    margin: 40px auto;
+
+    padding: 80px 70px;
+
+    color: #38251a;
+
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 21px;
+    line-height: 1.9;
+
+    position: relative;
+}
+
+/* Hide letter text before animation */
+
+.typing-text {
+    visibility: hidden;
+    margin-bottom: 22px;
+}
+
+/* Make visible while typing */
+
+.typing-text.typing-active {
+    visibility: visible;
+}
+
+/* Letter greeting */
+
+.letter-heading {
+    font-family: 'Dancing Script', cursive;
+    font-size: 42px;
+    color: #542d20;
+}
+
+/* Signature hidden */
+
+.signature {
+    visibility: hidden;
+    opacity: 0;
+
+    font-family: 'Dancing Script', cursive;
+    font-size: 35px;
+
+    text-align: right;
+    color: #702b27;
+
+    margin-top: 35px;
+    transition: opacity 2s ease;
+}
+
+.signature.show {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Cursor */
+
+.typing-cursor {
+    display: inline-block;
+    color: #6e3324;
+    animation: blinkCursor .7s infinite;
+}
+
+@keyframes blinkCursor {
+    50% {
+        opacity: 0;
+    }
+}
+.sign{
+    width: 200px;
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+    .letter-box {
+        padding: 65px 35px;
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .letter-heading {
+        font-size: 32px;
+    }
+
+    .signature {
+        font-size: 29px;
+    }
+
+}
+
+/* STORY */
+
+.story-box{
+max-width:850px;
+margin:auto;
+padding:50px 20px;
+border:1px solid #4a291c;
+background:linear-gradient(135deg,#100a0a,#26080c);
+}
+
+.story-date{
+font-size:55px;
+color:var(--gold);
+margin:20px;
+}
+
+.story-text{
+font-size:20px;
+color:#ccc;
+line-height:2;
+}
+
+/* BIRTHDAY SURPRISE */
+
+#surprise{
+background:radial-gradient(circle at center,#350710 0%,#050505 70%);
+}
+
+.gift{
+font-size:100px;
+cursor:pointer;
+animation:giftPulse 2s infinite;
+margin:30px;
+transition:.5s;
+}
+
+@keyframes giftPulse{
+0%,100%{transform:scale(1)}
+50%{transform:scale(1.1)}
+}
+
+.surprise-message{
+display:none;
+max-width:700px;
+margin:30px auto;
+animation:fadeIn 2s;
+}
+
+.surprise-message h2{
+font-family:'Dancing Script',cursive;
+color:var(--gold-light);
+font-size:55px;
+margin-bottom:25px;
+}
+
+.surprise-message p{
+font-size:20px;
+line-height:2;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(25px)}
+to{opacity:1;transform:translateY(0)}
+}
+
+/* MUSIC BUTTON */
+
+.music-control{
+position:fixed;
+bottom:20px;
+right:20px;
+z-index:20;
+background:#160607;
+border:1px solid var(--gold);
+color:var(--gold-light);
+border-radius:50%;
+width:55px;
+height:55px;
+font-size:20px;
+cursor:pointer;
+box-shadow:0 0 20px #8b152644;
+display:none;
+}
+
+footer{
+text-align:center;
+padding:40px 20px;
+color:#8d7662;
+border-top:1px solid #25140e;
+font-size:12px;
+letter-spacing:3px;
+}
+
+footer span{color:#a31b30}
+
+@media(max-width:750px){
+.memory-grid{grid-template-columns:repeat(2,1fr)}
+.memory-card img{height:200px}
+.letter-box{padding:30px 22px}
+nav{gap:13px}
+nav a{font-size:10px}
+}
+
+@media(max-width:450px){
+.memory-grid{grid-template-columns:1fr}
+.memory-card img{height:280px}
+}
+
+
+
+/* ============ DUBAI MEMORY SECTION ============ */
+
+.dubai-section {
+    background: #050505;
+    color: #eee;
+    min-height: 100vh;
+    padding: 100px 5%;
+    overflow: hidden;
+    position: relative;
+}
+
+/* Heading */
+
+.dubai-heading {
+    text-align: center;
+    margin-bottom: 100px;
+}
+
+.dubai-kicker {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 11px;
+    color: #a77b46;
+}
+
+.dubai-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 8vw, 100px);
+    font-weight: 400;
+    margin: 12px 0;
+    color: #a77b46;
+}
+
+.dubai-heading h2 span {
+    font-style: italic;
+    color: #a77b46;
+}
+
+.dubai-heading > p:last-child {
+    font-size: 15px;
+    color: #806d5b;
+}
+
+/* Photo wall */
+
+.dubai-photo-wall {
+    max-width: 1300px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+
+    gap: 50px 15px;
+    align-items: center;
+}
+
+/* Individual photographs */
+
+.dubai-card {
+    position: relative;
+    padding: 10px;
+    background: #f3eadf;
+
+    box-shadow: 0 12px 30px rgba(0,0,0,.18);
+
+    opacity: 0;
+    transform: translateY(100px) rotate(var(--rotation));
+
+    transition:
+        opacity 1s ease,
+        transform 1s cubic-bezier(.2,.7,.2,1),
+        box-shadow .5s ease;
+
+    transition-delay: var(--delay);
+}
+
+/* Revealed when scrolling */
+
+.dubai-card.show {
+    opacity: 1;
+    transform: translateY(0) rotate(var(--rotation));
+}
+
+/* Photo */
+
+.dubai-card img {
+    width: 100%;
+    height: 280px;
+
+    display: block;
+    object-fit: cover;
+
+    background: #c4b3a1;
+}
+
+/* Different photo angles */
+
+.dubai-card:nth-child(5n+1) {
+    --rotation: -8deg;
+}
+
+.dubai-card:nth-child(5n+2) {
+    --rotation: 6deg;
+}
+
+.dubai-card:nth-child(5n+3) {
+    --rotation: -4deg;
+}
+
+.dubai-card:nth-child(5n+4) {
+    --rotation: 9deg;
+}
+
+.dubai-card:nth-child(5n+5) {
+    --rotation: -6deg;
+}
+
+/* Hover */
+
+.dubai-card:hover {
+    transform: rotate(0deg) scale(1.12) !important;
+    z-index: 10;
+
+    box-shadow: 0 25px 45px rgba(0,0,0,.3);
+}
+
+/* Different heights for collage feel */
+
+.dubai-card:nth-child(3n) {
+    margin-top: 50px;
+}
+
+.dubai-card:nth-child(4n) {
+    margin-top: -30px;
+}
+
+/* Bottom message */
+
+.dubai-ending {
+    text-align: center;
+    margin-top: 120px;
+}
+
+.dubai-ending span {
+    font-size: 28px;
+    color: #a77b46;
+}
+
+.dubai-ending p {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(25px, 4vw, 38px);
+    color: #71543d;
+}
+
+/* Tablet */
+
+@media(max-width: 1000px) {
+    .dubai-photo-wall {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 35px 20px;
+    }
+
+    .dubai-card img {
+        height: 250px;
+    }
+}
+
+/* Mobile */
+
+@media(max-width: 600px) {
+
+    .dubai-section {
+        padding: 70px 5%;
+    }
+
+    .dubai-heading {
+        margin-bottom: 60px;
+    }
+
+    .dubai-photo-wall {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px 12px;
+    }
+
+    .dubai-card {
+        padding: 6px;
+    }
+
+    .dubai-card img {
+        height: 210px;
+    }
+
+    .dubai-card:nth-child(3n) {
+        margin-top: 25px;
+    }
+
+    .dubai-card:nth-child(4n) {
+        margin-top: -10px;
+    }
+
+    .dubai-ending {
+        margin-top: 70px;
+    }
+}
+
+/* Accessibility */
+
+@media(prefers-reduced-motion: reduce) {
+    .dubai-card {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+}
+
+#puzzle-section {
+  background: #080808;
+  color: #d4af70;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+#puzzle-section h2 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 42px;
+}
+
+.puzzle-subtitle {
+  color: #eee;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  margin-bottom: 30px;
+}
+
+#puzzle-board {
+  width: min(90vw, 420px);
+  aspect-ratio: 1 / 1;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  gap: 4px;
+  padding: 5px;
+  /* background:
+    repeating-linear-gradient(
+        to bottom,
+        #b38b8b 0px,
+        #5e3038 4px,
+        #d2aaaa 7px,
+        #351b22 10px
+  ); */
+  background: #5e3038 ;
+  border: 2px solid #5e3038;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.puzzle-piece {
+  border: 1px solid rgba(255, 215, 100, 0.3);
+  border-radius: 4px;
+  cursor: pointer;
+  background-image: url("assets/img5.jpeg");
+  background-size: 300% 300%;
+  transition: transform 0.25s, border 0.25s;
+}
+
+.puzzle-piece:hover {
+  border: 2px solid #b38b8b;
+  transform: scale(0.97);
+}
+
+.puzzle-piece.selected {
+  border: 3px solid #ff3b55;
+  box-shadow: 0 0 15px #ff3b55;
+  transform: scale(0.92);
+}
+
+#puzzle-status {
+  color: white;
+  margin-top: 20px;
+  font-size: 17px;
+}
+
+#puzzle-message {
+  display: none;
+  margin: 30px auto;
+  animation: puzzleReveal 1s ease;
+}
+
+#puzzle-message h2 {
+  color: #ff4d6d;
+  text-shadow: 0 0 15px #ff4d6d;
+}
+
+#puzzle-message p {
+  color: white;
+  font-size: 20px;
+}
+
+#puzzle-reset {
+  background: transparent;
+  border: 1px solid #eee ;
+  color: #9e793d ;
+  padding: 12px 25px;
+  border-radius: 30px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+#puzzle-reset:hover {
+  background: #9e793d ;
+  color: black;
+}
+
+@keyframes puzzleReveal {
+  from {
+    opacity: 0;
+    transform: scale(0.7);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div id="particles"></div>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+  <source src="happy-birthday.mp3" type="audio/mpeg">
+</audio>
+
+<button class="music-control" id="musicButton" onclick="toggleMusic()">♫</button>
+
+<!-- FIRST SCREEN: PASSWORD -->
+<section id="gate">
+
+  <div class="gate-content">
+
+    <p class="small-title">A little gift from my heart</p>
+
+    <h1 class="gate-title">
+      A Story Written<br>
+      <span class="gold">With Love</span>
+    </h1>
+
+    <div class="gate-heart">❤️</div>
+
+    <p class="script">For My Forever Love</p>
+
+    <h2 class="birthday-text">
+      Happy Birthday, My Love! 🎂
+    </h2>
+
+    <p style="color:#aaa;margin-top:20px">
+      A secret world made only for you...
+    </p>
+
+    <div class="password-box">
+      <input
+        type="password"
+        id="password"
+        placeholder="Enter our secret password"
+      >
+
+      <br>
+
+      <button class="main-btn" onclick="enterWebsite()">
+        ENTER ♥
+      </button>
+
+      <p id="error"></p>
+    </div>
+
+    <p style="color:#777;font-size:12px;margin-top:25px">
+      Hint: A date that means everything to us ✨
+    </p>
+
+  </div>
+</section>
+
+<!-- MAIN WEBSITE -->
+<div id="website">
+
+  <nav>
+    <a href="#memories">Memories</a>
+    <a href="#letter">Love Letter</a>
+    <a href="#dubai">UAE Album</a>
+    <a href="#puzzle-section">Puzzle Game</a>
+    <a href="#story">Our Story</a>
+    <a href="#surprise">Birthday Surprise</a>
+  </nav>
+
+  <!-- WELCOME -->
+  <header id="intro">
+
+    <div class="intro-content">
+
+      <p class="small-title">Our little universe</p>
+
+      <h1 class="intro-title">
+        Every Love Story<br>
+        Is Beautiful,<br>
+        <span class="gold">But Ours Is My Favorite.</span>
+      </h1>
+
+      <div class="intro-heart">♡</div>
+
+      <p class="script">Happy Birthday, My Love ❤️</p>
+
+      <a href="#memories" class="main-btn">Explore Our Memories</a>
+
+    </div>
+  </header>
+
+<!-- MEMORIES: HANGING PHOTO FRAMES -->
+<section class="content-section" id="memories">
+
+    <p class="section-label">Chapter One</p>
+
+    <h2 class="section-title">
+        Our <span class="gold">Memories</span>
+    </h2>
+
+    <p class="section-subtitle">
+        Every moment with you becomes my favorite memory ❤️
+    </p>
+
+    <div class="hanging-gallery">
+
+        <!-- LEFT COLUMN -->
+        <div class="hanging-frame frame-1">
+            <div class="chain"></div>
+            <div class="photo-frame">
+                <img src="assets/img1.jpeg" alt="Our memory">
+            </div>
+            <p>My favorite moment ♡</p>
+        </div>
+
+        <div class="hanging-frame frame-2">
+            <div class="chain"></div>
+            <div class="photo-frame">
+                <img src="assets/img4.jpeg" alt="Our memory">
+            </div>
+            <p>My favorite smile ♡</p>
+        </div>
+
+        <div class="hanging-frame frame-3">
+            <div class="chain"></div>
+            <div class="photo-frame">
+                <img src="assets/img2.jpeg" alt="Our memory">
+            </div>
+            <p>My happiness ♡</p>
+        </div>
+
+        <!-- CENTER COLUMN -->
+        <div class="hanging-frame frame-4">
+            <div class="chain"></div>
+            <div class="photo-frame">
+                <img src="assets/img5.jpeg" alt="Our memory">
+            </div>
+            <p>Beautiful Suprise  ♡</p>
+            <!-- My forever -->
+        </div>
+
+        <div class="hanging-frame frame-5">
+            <div class="chain"></div>
+            <div class="photo-frame">
+                <img src="assets/img6.jpeg" alt="Our memory">
+            </div>
+            <p>Beautiful memories ♡</p>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="hanging-frame frame-6">
+            <div class="chain"></div>
+            <div class="photo-frame">
+                <img src="assets/img7.jpeg" alt="Our memory">
+            </div>
+            <p>Us, always ♡</p>
+        </div>
+
+        <div class="hanging-frame frame-7">
+            <div class="chain"></div>
+            <div class="photo-frame">
+                <img src="assets/img8.jpeg" alt="Our memory">
+            </div>
+            <p>My whole heart ♡</p>
+        </div>
+
+        <div class="hanging-frame frame-8">
+            <div class="chain"></div>
+            <div class="photo-frame">
+                <img src="assets/img11.jpeg" alt="Our memory">
+            </div>
+            <p>Forever yours ♡</p>
+        </div>
+
+        <div class="hanging-frame frame-9">
+            <div class="chain"></div>
+            <div class="photo-frame">
+                <img src="assets/img9.jpeg" alt="Our memory">
+            </div>
+            <p>My forever ♡</p>
+        </div>
+
+    </div>
+
+</section>
+
+  <!-- LOVE LETTER -->
+  <section class="content-section" id="letter">
+
+        <p class="section-label">Chapter Two</p>
+
+        <h2 class="section-title">
+            A Letter <span class="gold">For You</span>
+        </h2>
+
+        <div class="letter-box" id="loveLetter">
+
+            <h3 class="letter-heading">My Love,</h3>
+
+            <p class="typing-text">
+                You are my today and all of my tomorrows.
+                With you, every moment is beautiful.
+            </p>
+
+            <p class="typing-text">
+                Thank you for being my happiness, my strength,
+                my comfort, and the person I want beside me
+                through every chapter of life.
+            </p>
+
+            <p class="typing-text">
+                I wish your birthday brings you everything
+                your beautiful heart deserves.
+                I wish you success, peace, happiness,
+                and endless reasons to smile.
+            </p>
+
+            <p class="typing-text">
+                If I could choose again, in every lifetime,
+                in every universe, I would still choose you.
+            </p>
+
+            <p class="typing-text">
+                You are the most beautiful story my heart has ever written.
+            </p>
+
+            <div class="signature">Forever Yours ♥</div>
+
+            <img src="assets/sign.jpeg" alt="" class="sign">
+
+        </div>
+  </section>
+
+
+  <!--Dubai memories  -->
+  <section class="dubai-section" id="dubai">
+
+  <div class="dubai-heading">
+    <p class="dubai-kicker">A journey we keep in our hearts</p>
+    <h2>Dubai <span>Memories</span></h2>
+    <p>Every picture holds a moment I wish I could relive.</p>
+  </div>
+
+  <div class="dubai-photo-wall" id="dubaiGallery">
+    <!-- Automatically generated photos -->
+  </div>
+
+  <div class="dubai-ending">
+    <span>♥</span>
+    <p>Dubai was beautiful, but it was more beautiful with you.</p>
+  </div>
+
+</section>
+
+<!-- puzzle -->
+<section id="puzzle-section">
+  <h2>One Beautiful Little Surprise ❤️</h2>
+  <p class="puzzle-subtitle">
+    Put the pieces together to reveal our memory...
+  </p>
+
+  <div id="puzzle-board"></div>
+
+  <p id="puzzle-status">Tap two pieces to swap them 🧩</p>
+
+  <div id="puzzle-message">
+    <h2>You Complete Me ❤️</h2>
+    <p>Just like this puzzle, my life feels complete with you.</p>
+  </div>
+
+  <button id="puzzle-reset">Try Again ↻</button>
+</section>
+
+  <!-- OUR STORY -->
+  <section class="content-section" id="story">
+
+    <p class="section-label">Chapter Three</p>
+
+    <h2 class="section-title">
+      The Beginning <span class="gold">Of Forever</span>
+    </h2>
+
+    <div class="story-box">
+
+      <div style="font-size:50px">🥀</div>
+
+      <p class="story-text">
+        Some people enter our lives and change everything.
+        You were the beginning of my favorite chapter.
+      </p>
+
+      <div class="story-date">❤️</div>
+
+      <p class="story-text">
+        Every day, I am grateful that our paths crossed.
+        My favorite journey will always be the one
+        I get to take with you.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- BIRTHDAY GIFT -->
+  <section class="content-section" id="surprise">
+
+    <p class="section-label">The Final Chapter</p>
+
+    <h2 class="section-title">
+      Made With <span class="gold">Endless Love</span> ♥
+    </h2>
+
+    <p class="section-subtitle">
+      A little surprise just for you.
+    </p>
+
+    <div class="gift" onclick="openGift()">🎁</div>
+
+    <p>Click the gift to open your birthday surprise.</p>
+
+    <div class="surprise-message" id="surpriseMessage">
+
+      <h2>Happy Birthday, My Love! ❤️</h2>
+
+      <p>
+        You deserve more than gifts.
+        You deserve a lifetime of love, laughter,
+        happiness, beautiful memories,
+        and every dream coming true.
+      </p>
+
+      <p style="color:#d4af70;margin-top:25px">
+        I love you today, tomorrow,
+        and for every day of forever. ❤️
+      </p>
+
+      <div style="font-size:100px;margin:30px">🎂</div>
+
+    </div>
+
+  </section>
+
+  <footer>
+    MADE WITH ENDLESS LOVE <span>♥</span>
+    <br><br>
+    OUR STORY • OUR MEMORIES • FOREVER
+  </footer>
+
+</div>
+
+<script>
+
+/* YOUR PASSWORD */
+const SECRET_PASSWORD = "13625";
+
+/* PARTICLES */
+function createParticles(){
+  const container=document.getElementById("particles");
+  const symbols=["♥","♡","✦","✧"];
+
+  for(let i=0;i<35;i++){
+    const p=document.createElement("span");
+    p.className="particle";
+    p.innerHTML=symbols[Math.floor(Math.random()*symbols.length)];
+    p.style.left=Math.random()*100+"%";
+    p.style.fontSize=(12+Math.random()*25)+"px";
+    p.style.animationDuration=(8+Math.random()*12)+"s";
+    p.style.animationDelay=Math.random()*10+"s";
+    container.appendChild(p);
+  }
+}
+
+createParticles();
+
+/* PASSWORD + MUSIC */
+function enterWebsite(){
+
+  const input=document.getElementById("password").value;
+  const error=document.getElementById("error");
+
+  if(input===SECRET_PASSWORD){
+
+    error.innerText="";
+
+    document.getElementById("gate").style.transition="opacity 1s";
+    document.getElementById("gate").style.opacity="0";
+
+    setTimeout(()=>{
+
+      document.getElementById("gate").style.display="none";
+      document.getElementById("website").style.display="block";
+
+      document.getElementById("musicButton").style.display="block";
+
+      const music=document.getElementById("music");
+
+      music.volume=0.5;
+
+      music.play().then(()=>{
+        document.getElementById("musicButton").innerHTML="♫";
+      }).catch(()=>{
+        document.getElementById("musicButton").innerHTML="▶";
+      });
+
+      confetti();
+
+    },1000);
+
+  }else{
+
+    error.innerText="Wrong password, my love. Try again ❤️";
+
+  }
+}
+
+/* ENTER KEY */
+document.getElementById("password").addEventListener("keydown",function(e){
+  if(e.key==="Enter")enterWebsite();
+});
+
+/* MUSIC BUTTON */
+function toggleMusic(){
+
+  const music=document.getElementById("music");
+  const button=document.getElementById("musicButton");
+
+  if(music.paused){
+    music.play();
+    button.innerHTML="♫";
+  }else{
+    music.pause();
+    button.innerHTML="▶";
+  }
+
+}
+
+/* GIFT */
+function openGift(){
+
+  const message=document.getElementById("surpriseMessage");
+
+  message.style.display="block";
+
+  confetti();
+
+  message.scrollIntoView({
+    behavior:"smooth",
+    block:"center"
+  });
+
+}
+
+/* CONFETTI */
+function confetti(){
+
+  const symbols=["❤️","✨","🌹","♥","💛","🎉"];
+
+  for(let i=0;i<80;i++){
+
+    const p=document.createElement("span");
+
+    p.className="particle";
+    p.innerHTML=symbols[Math.floor(Math.random()*symbols.length)];
+
+    p.style.position="fixed";
+    p.style.left=Math.random()*100+"vw";
+    p.style.bottom="0";
+    p.style.fontSize=(15+Math.random()*30)+"px";
+    p.style.animationDuration=(3+Math.random()*5)+"s";
+
+    document.body.appendChild(p);
+
+    setTimeout(()=>p.remove(),9000);
+
+  }
+
+}
+/* ============ DUBAI PHOTO GALLERY ============ */
+
+const DUBAI_PHOTO_COUNT = 15;
+
+const gallery = document.getElementById("dubaiGallery");
+
+for (let i = 1; i <= DUBAI_PHOTO_COUNT; i++) {
+
+    const card = document.createElement("div");
+
+    card.className = "dubai-card";
+
+    card.style.setProperty(
+        "--delay",
+        `${(i % 5) * 120}ms`
+    );
+
+    card.innerHTML = `
+        <img
+            src="assets/dubai${i}.jpg"
+            alt="Dubai memory ${i}"
+            loading="lazy"
+        >
+    `;
+
+    gallery.appendChild(card);
+}
+
+/* Scroll reveal animation */
+
+const observer = new IntersectionObserver(
+    (entries) => {
+        entries.forEach((entry) => {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.add("show");
+                observer.unobserve(entry.target);
+            }
+
+        });
+    },
+    {
+        threshold: 0.15
+    }
+);
+
+document.querySelectorAll(".dubai-card").forEach((card) => {
+    observer.observe(card);
+});
+
+/* ===== OLD PAPER LOVE LETTER TYPING ===== */
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const letter = document.getElementById("loveLetter");
+
+    if (!letter) return;
+
+    const paragraphs = letter.querySelectorAll(".typing-text");
+    const signature = letter.querySelector(".signature");
+
+    let started = false;
+
+    const sleep = ms =>
+        new Promise(resolve => setTimeout(resolve, ms));
+
+    async function typeParagraph(paragraph) {
+
+        const text = paragraph.textContent.trim();
+
+        paragraph.textContent = "";
+        paragraph.classList.add("typing-active");
+
+        const cursor = document.createElement("span");
+        cursor.className = "typing-cursor";
+        cursor.textContent = "|";
+
+        paragraph.appendChild(cursor);
+
+        for (const character of text) {
+
+            cursor.before(document.createTextNode(character));
+
+            await sleep(45);
+
+        }
+
+        cursor.remove();
+    }
+
+    async function startLetter() {
+
+        if (started) return;
+
+        started = true;
+
+        await sleep(500);
+
+        for (const paragraph of paragraphs) {
+
+            await typeParagraph(paragraph);
+
+            await sleep(800);
+        }
+
+        await sleep(500);
+
+        signature.classList.add("show");
+    }
+
+    const observer = new IntersectionObserver(entries => {
+
+        entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+                startLetter();
+
+                observer.disconnect();
+            }
+
+        });
+
+    }, {
+        threshold: 0.15
+    });
+
+    observer.observe(letter);
+
+});
+const puzzleBoard = document.getElementById("puzzle-board");
+const puzzleStatus = document.getElementById("puzzle-status");
+const puzzleMessage = document.getElementById("puzzle-message");
+const puzzleReset = document.getElementById("puzzle-reset");
+
+const puzzleSize = 3;
+let puzzlePieces = [];
+let selectedPiece = null;
+
+function createPuzzle() {
+  puzzlePieces = Array.from(
+    { length: puzzleSize * puzzleSize },
+    (_, i) => i
+  );
+
+  // Shuffle puzzle pieces
+  do {
+    puzzlePieces.sort(() => Math.random() - 0.5);
+  } while (
+    puzzlePieces.every((piece, index) => piece === index)
+  );
+
+  selectedPiece = null;
+  puzzleBoard.innerHTML = "";
+  puzzleMessage.style.display = "none";
+  puzzleStatus.textContent = "Tap two pieces to swap them 🧩";
+
+  renderPuzzle();
+}
+
+function renderPuzzle() {
+  puzzleBoard.innerHTML = "";
+
+  puzzlePieces.forEach((piece, position) => {
+    const tile = document.createElement("button");
+
+    tile.className = "puzzle-piece";
+    tile.dataset.position = position;
+
+    const originalRow = Math.floor(piece / puzzleSize);
+    const originalCol = piece % puzzleSize;
+
+    tile.style.backgroundPosition =
+      `${originalCol * 50}% ${originalRow * 50}%`;
+
+    if (selectedPiece === position) {
+      tile.classList.add("selected");
+    }
+
+    puzzleBoard.appendChild(tile);
+  });
+}
+
+puzzleBoard.addEventListener("click", function (e) {
+  const tile = e.target.closest(".puzzle-piece");
+  if (!tile) return;
+
+  const position = Number(tile.dataset.position);
+
+  if (selectedPiece === null) {
+    selectedPiece = position;
+    renderPuzzle();
+  } else if (selectedPiece === position) {
+    selectedPiece = null;
+    renderPuzzle();
+  } else {
+    // Swap pieces
+    [puzzlePieces[selectedPiece], puzzlePieces[position]] =
+      [puzzlePieces[position], puzzlePieces[selectedPiece]];
+
+    selectedPiece = null;
+    renderPuzzle();
+
+    checkPuzzle();
+  }
+});
+
+function checkPuzzle() {
+  const completed = puzzlePieces.every(
+    (piece, index) => piece === index
+  );
+
+  if (completed) {
+    puzzleStatus.textContent = "Puzzle completed! ❤️";
+    puzzleMessage.style.display = "block";
+  }
+}
+
+puzzleReset.addEventListener("click", createPuzzle);
+
+createPuzzle();
+</script>
+
+</body>
+</html>
